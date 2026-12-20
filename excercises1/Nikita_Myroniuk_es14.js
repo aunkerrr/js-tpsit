@@ -11,5 +11,9 @@ async function wait(ms) {
 }
 
 wait(1000).then(message => {
-    console.log("Timer finisheeeeeeeeed.");
+    console.log(message);
 });
+
+async function run() {
+    
+}

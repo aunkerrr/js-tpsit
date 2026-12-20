@@ -1,0 +1,14 @@
+# Local agent skills & rules (keep local only)
+.agents/
+
+# Runtime / test artifacts
+/saluto.txt
+
+# Dependencies & environment
+node_modules/
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.DS_Store

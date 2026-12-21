@@ -29,7 +29,9 @@ class Auto extends Veicolo {
 let renault = new Auto("Renault", "Kangoroo", 5);
 let pegeout = new Auto("Pegeout", "3008", 5);
 
-if (renault instanceof Veicolo && renault instanceof Auto) { 
+if (renault instanceof Veicolo && renault instanceof Auto) { /* Si verificano entrambi le condizioni 
+    perche renault estende il comportamento sia che Veicolo che Auto 
+// */
     renault.descrivi();
 }
 

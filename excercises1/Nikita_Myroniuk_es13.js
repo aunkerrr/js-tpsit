@@ -49,14 +49,14 @@ function registraUtente(eta) {
         throw new EtaValidatorException("L'eta deve essere un numero");
     }
 
-    if (eta < 0 || eta > 150) {
+    if (eta < 0 || eta > 120) {
         throw new EtaValidatorException("L'eta deve essere tra 0 e 120");
     }
 
     console.log("Utente registrato con successo.");
 }
 
-const testValues = [-25, 0 , 150, 153, 23, 18];
+const testValues = [-25, 0, 150, 153, 23, 18, 120];
 
 for (const number of testValues) {
     try {
@@ -66,7 +66,6 @@ for (const number of testValues) {
             console.log(`[Errore di validazione]: ${error.message}`);
         }
     } finally {
-        console.log(`[Errore generico]: ${error.message}`);
         console.log("Operazione efettuata");
     }
 }

@@ -22,6 +22,17 @@ class Auto extends Veicolo {
     }
 
     descrivi() {
-        
+        console.log(`<${this.marca}> (${this.modello}) (${this.numeroPorte})`);
     }
+}
+
+let renault = new Auto("Renault", "Kangoroo", 5);
+let pegeout = new Auto("Pegeout", "3008", 5);
+
+if (renault instanceof Veicolo && renault instanceof Auto) { 
+    renault.descrivi();
+}
+
+if (pegeout instanceof Veicolo && pegeout instanceof Auto) {
+    pegeout.descrivi();
 }

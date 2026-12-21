@@ -37,3 +37,37 @@ async function run() {
 }
 
 run();
+
+let list_promises = [];
+
+list_promises.push(
+    wait(1000)
+        .then(message => {
+            console.log(message);
+        })
+        .catch(error => {
+            console.error(error);
+        }),
+);
+
+list_promises.push(
+    wait(500)
+        .then(message => {
+            console.log(message);
+        })
+        .catch(error => {
+            console.error(error);
+        }),
+);
+
+async function runPromises(list_promises) {
+    if (list_promises.length < 1) {
+        throw new Error("List of promieses must be greater than zero");
+    }
+
+    const dateStart = Date.now();
+    await Promise.all(list_promises);
+    console.log("Time for operation to finish requiered:" + (Date.now() - dateStart));
+}
+
+runPromises(list_promises);

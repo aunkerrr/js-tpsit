@@ -15,5 +15,13 @@ wait(1000).then(message => {
 });
 
 async function run() {
-    
+    try {
+        console.log(await wait(1000));
+    } catch (error) {
+        throw new Error("There is an error occured during run function" + error.message);
+    } finally {
+        console.log("Operaion is finished.");
+    }
 }
+
+run();
